@@ -16,8 +16,20 @@ From microcontrollers to the cloud — built, tested and patented. ⚡
 </div>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&center=true&vCenter=true&width=800&color=00E7FF&lines=CEO+%40+GridPulse;Embedded+%26+IoT+Developer;Technical+Lead+%E2%80%94+Battery+Management+System;2+Patent+Applications+Published;Always+Building+Something+New" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&center=true&vCenter=true&width=800&color=00E7FF&lines=CEO+%40+GridPulse;Embedded+%26+IoT+Developer;Technical+Lead+%E2%80%94+Battery+Management+System;2+Patent+Applications+Published;Best+Pitch+%40+TiE+U+Global+Summit+2026;Always+Building+Something+New" alt="Typing SVG"/>
 </p>
+
+<p align="center">
+<a href="https://hrullekha.vercel.app/">🌐 Portfolio</a> &nbsp;|&nbsp;
+<a href="https://www.linkedin.com/in/hrullekhach">💼 LinkedIn</a> &nbsp;|&nbsp;
+<a href="mailto:hrullekhachopperla@gmail.com">✉️ Email</a>
+</p>
+
+---
+
+## 🙋 About Me
+
+Aspiring Embedded &amp; IoT Systems Engineer and B.Tech EEE undergraduate at Vishnu Institute of Technology, building field-validated industrial power and medical monitoring hardware. Open to embedded firmware internships, IoT prototyping collaborations and industrial telemetry pilots.
 
 ---
 
@@ -37,12 +49,12 @@ GridPulse
 </td>
 <td align="center" width="240">
 <h1>🏆</h1>
-<h3>2× First Prize</h3>
-SparkTank 4.0 &amp; Innovit
+<h3>2 Global Awards</h3>
+TiE U Global Summit 2026
 </td>
 <td align="center" width="240">
 <h1>📜</h1>
-<h3>2 Patents</h3>
+<h3>2 Patent Applications</h3>
 Published, Indian Patent Office
 </td>
 </tr>
@@ -132,15 +144,32 @@ Published, Indian Patent Office
 
 ## 🏅 Achievements
 
+🌍 **Best Pitch Award &amp; Best Pitch Deck Award — TiE U Global Summit 2026**, Indore (Dec 2026) — GridPulse, competing with 38 teams from across the globe
+
 🥇 **First Prize, Hardware Track — SparkTank 4.0** (Sep 2026) — GridPulse, among 100+ teams
 
-🥇 **First Prize, Hardware Track — Innovit** (Mar 2026) — SSMS-01 Smart Saline Monitoring System, among 100+ teams
+🥇 **First Prize, Hardware Track — Innovit** (Mar 2026) — SSMS-01, among 100+ teams
 
-🏆 **TiE Grad Regional Finals** (Nov 2026) — GridPulse, selected among 12+ regional finalists
+🥈 **1st Runner-Up — TiE Grad Regional Finals** (Nov 2026) — GridPulse, among 12+ regional finalists
 
-📜 **2 Patent Applications Published** — GridPulse &amp; SSMS-01, Indian Patent Office Journal, 2026
+---
 
-🎓 **Certifications** — C Programming (WaveInfoTech); Hindi (Dakshin Bharat Hindi Prachar Sabha)
+## 📜 Patent Applications (Published, Named Co-Inventor)
+
+| Invention | Application No. | Journal | Published |
+|---|---|---|---|
+| GridPulse (GPFC01) — Smart APFC Panel Monitoring | 202641118560 | No. 41/2026 | 09 Oct 2026 |
+| SSMS-01 — Smart IoT-Based Saline Monitoring | 202641057357 | No. 20/2026 | 15 May 2026 |
+
+---
+
+## 🎓 Certifications
+
+- Introduction to Internet of Things — NPTEL, IIT Kharagpur
+- Electric Vehicle Design &amp; Simulation — EduSkills Academy
+- EV Design &amp; Simulation Virtual Internship — AICTE · EduSkills
+- Diploma in C Programming — WaveInfoTech
+- Hindi Certification — Dakshin Bharat Hindi Prachar Sabha
 
 ---
 
@@ -148,7 +177,7 @@ Published, Indian Patent Office
 
 ### ⚡ GridPulse (GPFC01) — Smart APFC Panel Monitoring
 
-IoT-based Automatic Power Factor Correction monitoring system. Measures **6 electrical parameters** (voltage, current, kW, kVA, kVAR, power factor) and streams live data to a mobile app with real-time alerts. Validated at **Sai Ice Industry** under real industrial conditions with 3 simulated faults (low power factor, capacitor failure, MCB tripping). 🥇 SparkTank 4.0 · 📜 Patent App. No. 202641118560
+IoT-based Automatic Power Factor Correction monitoring system. Measures **6 electrical parameters** (voltage, current, kW, kVA, kVAR, power factor) and streams live data to a mobile app with real-time alerts. Validated at **Sai Ice Industry** under real industrial conditions with 3 simulated faults (low power factor, capacitor failure, MCB tripping). 🌍 TiE U Best Pitch &amp; Best Pitch Deck · 🥇 SparkTank 4.0 · 📜 Patent App. No. 202641118560
 
 `ESP32` `STM32` `MQTT` `Mobile App`
 
@@ -176,7 +205,7 @@ As Technical Lead, designed a BMS that monitors battery voltage, current and tem
 - 🔋 **Technical Lead, BMS (DTI)** — system design, integration and testing
 - 👥 **Team Lead, SSMS-01** — tasks, testing and final demo
 - 🧑‍🏫 **IoT Technical Trainer** — 3-day program for 12 participants
-- 🎤 **Presenter** — SparkTank 4.0, Innovit, TiE Grad Regional Finals
+- 🎤 **Presenter** — TiE U Global Summit 2026, SparkTank 4.0, Innovit, TiE Grad Regional Finals
 
 ---
 
@@ -198,7 +227,9 @@ As Technical Lead, designed a BMS that monitors battery voltage, current and tem
 ## 🌱 Education
 
 - **Vishnu Institute of Technology, Bhimavaram** — B.Tech EEE (3rd year) · CGPA 7.75/10 · 2028
-- **Aditya Junior College, Bhimavaram** — Intermediate (MPC) · 7.7 CGPA · 2024
+- **Aditya Junior College, Bhimavaram** — Intermediate (MPC) · 7.7 CGPA · 2022–2024
+
+**Languages:** English, Hindi, Telugu
 
 ---
 
@@ -206,6 +237,14 @@ As Technical Lead, designed a BMS that monitors battery voltage, current and tem
 
 <div align="center">
 
+<a href="https://www.linkedin.com/in/hrullekhach">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="45"/>
+</a>
+&nbsp;
+<a href="https://hrullekha.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-6A5ACD?style=for-the-badge" height="45"/>
+</a>
+&nbsp;
 <a href="mailto:hrullekhachopperla@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="45"/>
 </a>
