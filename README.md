@@ -76,8 +76,11 @@ Published, Indian Patent Office
 
 <div align="center">
 
-<!-- Auto-generated daily by .github/workflows/update-game.yml -->
-<img src="game.gif" alt="GitHub contribution graph space shooter game" width="100%"/>
+<!-- game.gif is auto-generated daily by .github/workflows/main.yml -->
+<a href="https://hrullekha213.github.io/hrullekha123/">
+  <img src="game.gif" alt="Play Commit Invaders" width="100%"/>
+</a>
+<h3><a href="https://hrullekha213.github.io/hrullekha123/">▶ PLAY THE GAME</a></h3>
 
 </div>
 
@@ -180,12 +183,12 @@ As Technical Lead, designed a BMS that monitors battery voltage, current and tem
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&theme=blueberry&show_icons=true&include_all_commits=true&count_private=true&card_width=430" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&theme=blueberry&layout=compact&card_width=430" width="42%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=hrullekha213&theme=blueberry&show_icons=true&include_all_commits=true&count_private=true&card_width=430" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hrullekha213&theme=blueberry&layout=compact&card_width=430" width="42%"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=blueberry" width="70%"/>
+<img src="https://streak-stats.demolab.com/?user=hrullekha213&theme=blueberry" width="70%"/>
 
 </div>
 
@@ -202,10 +205,6 @@ As Technical Lead, designed a BMS that monitors battery voltage, current and tem
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="45"/>
-</a>
-&nbsp;
 <a href="mailto:hrullekhachopperla@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="45"/>
 </a>
