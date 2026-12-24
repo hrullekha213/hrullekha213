@@ -76,9 +76,9 @@ Published, Indian Patent Office
 
 <div align="center">
 
-<!-- game.gif is auto-generated daily by .github/workflows/main.yml -->
+
 <a href="https://hrullekha213.github.io/hrullekha123/">
-  <img src="game.gif" alt="Play Commit Invaders" width="100%"/>
+  <img src="invaders.gif" alt="Play Commit Invaders" width="100%"/>
 </a>
 <h3><a href="https://hrullekha213.github.io/hrullekha123/">▶ PLAY THE GAME</a></h3>
 
