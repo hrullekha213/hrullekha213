@@ -81,6 +81,7 @@ Published, Indian Patent Office
   <img src="invaders.gif" alt="Play Commit Invaders" width="100%"/>
 </a>
 <h3><a href="https://hrullekha213.github.io/hrullekha123/">▶ PLAY THE GAME</a></h3>
+<p><sub>Tip: Ctrl+click (Cmd+click on Mac) to open in a new tab</sub></p>
 
 </div>
 
